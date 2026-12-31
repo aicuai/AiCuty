@@ -15,6 +15,7 @@ AiCuty（人とAIがつくるアイドルプロジェクト）のデザイン共
 |---|---|
 | メンバーの設定（外見・性格・口調・担当） | `<CharacterName>/README.md`（6 人ぶん。下の表） |
 | 6 人の一覧を 1 ファイルで | [docs/members.md](docs/members.md)、[README.md](README.md) |
+| メンバー同士の呼び方（6×6 の対応表） | [docs/call-names.md](docs/call-names.md) |
 | 壊してはいけない表記 | 本ファイル第 2 節 |
 | キャラクターシートの作り方 | [docs/character-sheet-workflow.md](docs/character-sheet-workflow.md) |
 | GPT-Image-2.5 用リファレンスの規格 | [docs/CHARACTER-SHEET-STANDARD.md](docs/CHARACTER-SHEET-STANDARD.md)、`<CharacterName>/gpt-2.5-flare/` |
